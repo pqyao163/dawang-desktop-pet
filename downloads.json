@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-02T02:47:38Z",
+  "updated": "2026-12-02T11:24:09Z",
   "versions": [
+    {
+      "version": "v1.1.1",
+      "published": "2026-12-02T11:23:59Z",
+      "downloads": 0
+    },
     {
       "version": "v1.1.0",
       "published": "2026-11-27T06:11:26Z",
-      "downloads": 5
+      "downloads": 7
     },
     {
       "version": "v1.0.0",
